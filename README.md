@@ -1,4 +1,4 @@
-🎉 Event Management System
+# 🎉 Event Management System
 
 A web-based Event Management System built using PHP, MySQL, and Bootstrap. This project allows users to manage events, registrations, and dashboards efficiently. The system supports two distinct types of users: Students and Administrators, each with clearly defined roles and permissions.
 
@@ -20,3 +20,21 @@ A web-based Event Management System built using PHP, MySQL, and Bootstrap. This 
 - HTML, CSS, JavaScript
 - Bootstrap
 - Apache (WAMP)
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+git clone https://github.com/KhushiSingh2706/Event-Management-System.git
+
+2. Move project to:
+
+C:\wamp64\www\
+
+3. Start WAMP server
+
+4. Import database in phpMyAdmin
+
+5. Run in browser:
+
+http://localhost/ems3
